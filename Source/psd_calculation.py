@@ -8,10 +8,10 @@ from astropy import units as u
 import pandas as pd
 import IRBEM
 
-from Download_data import download_ect as dd_ect
-from Download_data import download_omni as dd_omni
-from Process_data import process_ect as pp_ect
-from Process_data import process_omni as pp_omni
+from Download_data.rbsp import download_ect as dd_ect
+from Download_data.omni import download_omni as dd_omni
+from Process_data.rbsp import process_ect as pp_ect
+from Process_data.omni import process_omni as pp_omni
 
 import Source.invariants_calculation as inv
 import Source.fedu_processing as fp
